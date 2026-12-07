@@ -1,4 +1,4 @@
-<img width="1440" height="2560" alt="image" src="https://github.com/user-attachments/assets/2c374f98-11fb-4834-a9a2-cd9d3149e50e" /># EXPT 1b: Computation-of-DFT-using-FFT-ALGORITHM
+
 
 ## AIM
 To perform and verify DFT using FFT-ALGORITHM by SCILAB.
@@ -34,7 +34,7 @@ subplot(3,1,3); plot2d3(K1, phase); xlabel('Frequency (k)'); ylabel('Phase (Radi
 <img width="1440" height="2560" alt="image" src="https://github.com/user-attachments/assets/dac4a841-3ce3-4de0-b1fa-55544c4200b4" />
 
 
-
+<img width="1440" height="2560" alt="image" src="https://github.com/user-attachments/assets/2c374f98-11fb-4834-a9a2-cd9d3149e50e" /># EXPT 1b: Computation-of-DFT-using-FFT-ALGORITHM
 
 
 
